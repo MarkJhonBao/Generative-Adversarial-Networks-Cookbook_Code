@@ -191,8 +191,6 @@ gan.save_images(generated_images, 'output/generated.png')
 
 ## 🤝 贡献指南
 
-欢迎贡献代码、报告问题或提出改进建议！
-
 1. Fork本仓库
 2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
 3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
@@ -219,5 +217,3 @@ gan.save_images(generated_images, 'output/generated.png')
 ---
 
 **注意**: 本项目仅用于学习和研究目的。在使用GAN技术时，请注意潜在的伦理问题，如深度伪造(Deepfake)等。
-
-⭐ 如果这个项目对你有帮助，请给个Star支持一下！
