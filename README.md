@@ -79,7 +79,7 @@ tensorboard>=2.4.0
 
 ### 1. 克隆仓库
 ```bash
-git clone https://github.com/yourusername/Generative-Adversarial-Networks-Cookbook.git
+git clone https://github.com/MarkJhonBao/Generative-Adversarial-Networks-Cookbook_Code.git
 cd Generative-Adversarial-Networks-Cookbook
 ```
 
